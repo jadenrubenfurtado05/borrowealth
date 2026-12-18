@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-cinzel: "Cinzel", serif;
+  --font-inter: "Inter", system-ui, sans-serif;
+}
+
+html { -webkit-font-smoothing: antialiased; }
+body { background: #F5F7F9; color: #0F172A; font-family: var(--font-inter); }
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+
+:focus-visible { outline: 2px solid #0F766E; outline-offset: 2px; border-radius: 6px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+.tabular { font-variant-numeric: tabular-nums; }

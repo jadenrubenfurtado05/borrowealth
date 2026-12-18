@@ -1,0 +1,54 @@
+[
+ {
+  "step": "onboard",
+  "score": 640
+ },
+ {
+  "step": "EARLY:0",
+  "score": 647
+ },
+ {
+  "step": "ON_TIME:0",
+  "score": 653
+ },
+ {
+  "step": "LATE:20",
+  "score": 639
+ },
+ {
+  "step": "ON_TIME:0",
+  "score": 645
+ },
+ {
+  "step": "ON_TIME:0",
+  "score": 651
+ },
+ {
+  "step": "ON_TIME:0",
+  "score": 657
+ },
+ {
+  "step": "LOAN_COMPLETED",
+  "score": 672
+ },
+ {
+  "step": "REASSESS:700",
+  "score": 679
+ },
+ {
+  "step": "ON_TIME:0",
+  "score": 684
+ },
+ {
+  "step": "LATE:25",
+  "score": 668
+ },
+ {
+  "step": "EARLY:0",
+  "score": 674
+ },
+ {
+  "step": "DEFAULT",
+  "score": 554
+ }
+]

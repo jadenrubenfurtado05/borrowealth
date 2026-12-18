@@ -1,0 +1,49 @@
+{
+  "rows": 614,
+  "rejection_rate": 0.3127,
+  "note": "Label = approval decision (rejected=1), not default. Methodology-transfer test only.",
+  "cv": {
+    "Logistic Regression": {
+      "cv_auc_mean": 0.7552,
+      "cv_auc_std": 0.0429
+    },
+    "Decision Tree": {
+      "cv_auc_mean": 0.7523,
+      "cv_auc_std": 0.046
+    },
+    "Random Forest": {
+      "cv_auc_mean": 0.7851,
+      "cv_auc_std": 0.0401
+    },
+    "XGBoost": {
+      "cv_auc_mean": 0.7842,
+      "cv_auc_std": 0.0329
+    },
+    "Credit_History only": {
+      "cv_auc_mean": 0.7136,
+      "cv_auc_std": 0.0355
+    }
+  },
+  "xgb_holdout_auc": 0.7406,
+  "shap_mean_abs": {
+    "credit_history": 0.23849999904632568,
+    "loan_amount": 0.07900000363588333,
+    "emi_to_income": 0.039000000804662704,
+    "emi": 0.0272000003606081,
+    "applicant_income": 0.02449999935925007,
+    "area_semiurban": 0.02370000071823597,
+    "coapplicant_income": 0.023399999365210533,
+    "loan_to_income": 0.021400000900030136,
+    "dependents": 0.01590000092983246,
+    "total_income": 0.011699999682605267,
+    "graduate": 0.007300000172108412,
+    "self_employed": 0.0,
+    "loan_term_m": 0.0,
+    "credit_history_missing": 0.0,
+    "area_urban": 0.0
+  },
+  "fidelity_gate_pass_rate": 1.0,
+  "additivity_pass_rate": 1.0,
+  "deletion_pass_rate": 1.0,
+  "stability_pass_rate": 1.0
+}

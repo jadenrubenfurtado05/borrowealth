@@ -1,0 +1,6 @@
+tier,borrowers,observed_default_rate,mean_predicted_pd,min_score,max_score,share_of_borrowers,category,decision,apr
+A,15194,0.1165,0.0819,700,886,0.1545,Low,APPROVE,0.11
+B,26801,0.1799,0.1446,660,699,0.2725,Low,APPROVE,0.14
+C,27356,0.2515,0.2146,630,659,0.2781,Medium,APPROVE_WITH_CONDITIONS,0.17
+D,23713,0.3138,0.2816,600,629,0.2411,High,MANUAL_REVIEW,0.21
+E,5300,0.4189,0.3873,445,599,0.0539,High,REJECT,

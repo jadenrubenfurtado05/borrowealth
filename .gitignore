@@ -1,0 +1,12 @@
+node_modules/
+.env
+.venv/
+blockchain/artifacts/
+blockchain/cache/
+blockchain/typechain-types/
+backend/src/deployment.json
+frontend/dist/
+__pycache__/
+.pytest_cache/
+ai-service/data/train.csv
+ai-service/data/test.csv

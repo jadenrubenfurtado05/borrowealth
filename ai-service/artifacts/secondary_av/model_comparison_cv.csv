@@ -1,0 +1,6 @@
+,cv_auc_mean,cv_auc_std
+Logistic Regression,0.7552,0.0429
+Decision Tree,0.7523,0.046
+Random Forest,0.7851,0.0401
+XGBoost,0.7842,0.0329
+Credit_History only,0.7136,0.0355
